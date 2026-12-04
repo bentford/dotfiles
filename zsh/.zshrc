@@ -14,7 +14,7 @@ zstyle ':omz:update' mode auto      # update automatically without asking
 
 zstyle ':omz:update' frequency 14
 
-export PATH="/opt/homebrew/bin:$HOME/bin:$PATH:$HOME/.local/bin"
+export PATH="/opt/homebrew/bin:$HOME/bin:$PATH:$HOME/.local/bin:$HOME/.cargo/bin:$HOME/go/bin"
 
 plugins=(git alias-finder tmux)
 ZSH_TMUX_AUTOCONNECT=true
